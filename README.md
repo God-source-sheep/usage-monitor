@@ -27,3 +27,7 @@ claude plugin install usage-monitor --marketplace God-source-sheep/usage-monitor
 ```
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `God-source-sheep/usage-monitor`, then Add plugin.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
