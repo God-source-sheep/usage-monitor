@@ -1,0 +1,6 @@
+{
+  "name": "usage-monitor",
+  "version": "0.1.0",
+  "description": "A small pane beside the chat with your real 5-hour and weekly usage, and a mascot that reacts to it",
+  "types": "./types/index.d.ts"
+}
